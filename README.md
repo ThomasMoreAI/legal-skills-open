@@ -99,7 +99,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full walkthrough.
 
 ## Coverage by jurisdiction
 
-54 jurisdictions, sorted by plugin count. Click any code to browse plugins
+55 jurisdictions, sorted by plugin count. Click any code to browse plugins
 and skills for that jurisdiction.
 
 | Jurisdiction | Plugins | Jurisdiction | Plugins |
@@ -123,14 +123,15 @@ and skills for that jurisdiction.
 | 🇹🇷 [`tr/`](tr/) — Türkiye | 8 | 🇪🇬 [`eg/`](eg/) — Egypt | 1 |
 | 🇺🇦 [`ua/`](ua/) — Ukraine | 7 | 🇭🇰 [`hk/`](hk/) — Hong Kong SAR | 1 |
 | 🇨🇦 [`ca/`](ca/) — Canada | 6 | 🇭🇷 [`hr/`](hr/) — Croatia | 1 |
-| 🇨🇭 [`ch/`](ch/) — Switzerland | 6 | 🇮🇪 [`ie/`](ie/) — Ireland | 1 |
-| 🇰🇷 [`kr/`](kr/) — South Korea | 6 | 🇱🇹 [`lt/`](lt/) — Lithuania | 1 |
-| 🇦🇪 [`ae/`](ae/) — UAE | 5 | 🇱🇻 [`lv/`](lv/) — Latvia | 1 |
-| 🇩🇿 [`dz/`](dz/) — Algeria | 5 | 🇳🇬 [`ng/`](ng/) — Nigeria | 1 |
-| 🇸🇦 [`sa/`](sa/) — Saudi Arabia | 5 | 🇳🇴 [`no/`](no/) — Norway | 1 |
-| 🇸🇬 [`sg/`](sg/) — Singapore | 5 | 🇵🇪 [`pe/`](pe/) — Peru | 1 |
-| 🇦🇺 [`au/`](au/) — Australia | 4 | 🇷🇴 [`ro/`](ro/) — Romania | 1 |
-| 🇯🇵 [`jp/`](jp/) — Japan | 4 | 🇿🇦 [`za/`](za/) — South Africa | 1 |
+| 🇨🇭 [`ch/`](ch/) — Switzerland | 6 | 🇮🇩 [`id/`](id/) — Indonesia | 1 |
+| 🇰🇷 [`kr/`](kr/) — South Korea | 6 | 🇮🇪 [`ie/`](ie/) — Ireland | 1 |
+| 🇦🇪 [`ae/`](ae/) — UAE | 5 | 🇱🇹 [`lt/`](lt/) — Lithuania | 1 |
+| 🇩🇿 [`dz/`](dz/) — Algeria | 5 | 🇱🇻 [`lv/`](lv/) — Latvia | 1 |
+| 🇸🇦 [`sa/`](sa/) — Saudi Arabia | 5 | 🇳🇬 [`ng/`](ng/) — Nigeria | 1 |
+| 🇸🇬 [`sg/`](sg/) — Singapore | 5 | 🇳🇴 [`no/`](no/) — Norway | 1 |
+| 🇦🇺 [`au/`](au/) — Australia | 4 | 🇵🇪 [`pe/`](pe/) — Peru | 1 |
+| 🇯🇵 [`jp/`](jp/) — Japan | 4 | 🇷🇴 [`ro/`](ro/) — Romania | 1 |
+| | | 🇿🇦 [`za/`](za/) — South Africa | 1 |
 
 ---
 
