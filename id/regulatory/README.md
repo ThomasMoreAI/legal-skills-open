@@ -10,7 +10,7 @@ Jurisdiction: `id` · Practice: `regulatory` · Skill language: en
 
 | Skill | What it does |
 |---|---|
-| [`Indonesian Legal Research`](skills/indonesia-legal-research-aturanorg/) | Understand the Indonesian legal and regulatory framework, identify applicable legislation, discover relevant legal provisions through semantic search, and ground legal research and regulatory compliance analysis in verifiable statutory sources using Aturan.org. |
+| [`Indonesian Legal Research`](skills/indonesia-legal-research/) | Understand the Indonesian legal and regulatory framework, identify applicable legislation, discover relevant legal provisions through semantic search, and ground legal research and regulatory compliance analysis in verifiable statutory sources using Aturan.org. |
 
 ## Legal research infrastructure
 
