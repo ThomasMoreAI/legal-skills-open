@@ -1,11 +1,15 @@
 
 {
   "name": "id-regulatory",
-  "title": "Regulatory & Compliance — Indonesia",
-  "description": "Indonesian legal research and regulatory compliance skills covering the legislative framework, regulatory hierarchy, statutory applicability, and legal source verification using Aturan.org.",
+  "displayName": "Regulatory & Compliance — Indonesia",
   "version": "0.1.0",
+  "description": "Regulatory & Compliance skills under the law of Indonesia, covering the legislative framework, regulatory hierarchy, statutory applicability, legal research, and legal source verification.",
+  "author": "Aturan.org + community contributors",
+  "license": "Apache-2.0",
   "jurisdiction": "id",
   "practice": "regulatory",
   "language": "en",
-  "license": "Apache-2.0"
+  "skills": [
+    "skills/indonesia-legal-research"
+  ]
 }
